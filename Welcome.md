@@ -1,0 +1,1 @@
+Documentation is divided into two parts, the first part is designated to developers guide, and the second part is for user manual.
