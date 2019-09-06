@@ -1,1 +1,0 @@
-Welcome to the passwords wiki! You can browse technical and user wiki.
